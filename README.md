@@ -55,6 +55,20 @@ Deux familles, dans `logo/branches/`. Le monogramme n'y est jamais déformé ni 
 - Le texte des SVG est vectorisé : aucune police n'est requise. Les sources avec `<text>` sont dans `logo/branches/src/`. Modifiez-les, puis lancez `npm run build:branches`.
 - `logo/branches/planche.svg` (et `.png`) montre toutes les variantes en clair et en sombre.
 
+## Logos de saison
+
+Cinq avatars carrés dans `logo/saisons/` : `halloween`, `noel`, `nouvel-an`, `saint-valentin`, `paques`. Le monogramme garde sa forme. La saison passe par le décor autour, le fond et le carré d’accent (citrouille, cadeau, cœur…).
+
+| Fichier | Usage |
+|---|---|
+| `tlf-avatar-<saison>.svg` et `-512.png` | Version fixe : avatar Discord, GitHub, réseaux |
+| `tlf-avatar-<saison>-anime-512.gif` | Version animée, boucle de 3 s : icône de serveur Discord animée, posts |
+| `tlf-avatar-<saison>-anime.svg` | Version animée vectorielle (CSS) pour le site. L’animation s’arrête si le visiteur a demandé moins de mouvement |
+
+- `logo/saisons/planche.png` montre les cinq versions côte à côte.
+- Les trois fichiers sortent du même script : `npm run build:saisons`. Pour retoucher une saison, modifiez `scripts/build-saisons.mjs` plutôt que les fichiers générés.
+- Hors saison, revenez à `logo/static/tlf-avatar.svg`.
+
 ## Intro vidéo
 
 `ident/tlf-studio-intro-sans-voix.mp4` : intro du studio de 8 s, sans voix off. À placer en tête des vidéos longues (trailers, dev-logs vidéo, présentations). Pour les formats courts, garder l'ident `TLF-ident-C-final`.
@@ -102,6 +116,7 @@ Prérequis : Node 20 ou plus, ffmpeg dans le PATH, `npm install`, puis `npx play
 | Commande | Effet |
 |---|---|
 | `npm run build:branches` | Régénère `logo/branches/` (SVG vectorisés, PNG, planche) depuis `logo/branches/src/` |
+| `npm run build:saisons` | Régénère `logo/saisons/` (SVG fixes et animés, PNG, GIF, planche) |
 | `npm run analyse:ident` | Mesure les attaques de C-final et écrit `ident/timing.json` (partie `full`) |
 | `npm run cut:ident` | Coupe, normalise et exporte le logo sonore court, écrit `ident/timing.json` (partie `short`) |
 | `npm run export:animations` | Exporte les 24 vidéos (et leurs versions muettes) dans `exports/` |
