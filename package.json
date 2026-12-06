@@ -14,7 +14,8 @@
     "miniatures": "node miniatures/generate.mjs",
     "build:presse": "node scripts/build-presse.mjs",
     "sync:presse": "node scripts/sync-presse.mjs",
-    "build:saisons": "node scripts/build-saisons.mjs"
+    "build:saisons": "node scripts/build-saisons.mjs",
+    "build:bannieres-saisons": "node scripts/build-bannieres-saisons.mjs"
   },
   "devDependencies": {
     "@resvg/resvg-js": "^2.6.2",

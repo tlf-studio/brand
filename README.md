@@ -79,7 +79,21 @@ Cinq avatars carrés dans `logo/saisons/` : `halloween`, `noel`, `nouvel-an`, `s
 |---|---|---|
 | `fonds/tlf-fond-invitation-studio-1920x1080.png` | 1920 × 1080 | Monogramme en blocs 3D sur fond sombre : fond d'invitation du serveur Discord, fond d'écran, vignette de présentation |
 | `bannieres/tlf-bot-banniere-vagues-680x240.gif` | 680 × 240, animée | Bannière du profil de TLF Bot (vagues aux couleurs du studio) |
+| `bannieres/saisons/tlf-bot-banniere-<saison>-…` | 680 × 240 | Bannières de saison du profil de TLF Bot (voir plus bas) |
 | `bannieres/tlf-communaute-discord-1200x600.png` | 1200 × 600 | « Communauté · Join us » avec Tango, la mascotte : invitation au serveur Discord (annuaires de serveurs, posts) |
+
+### Bannières de saison du bot
+
+Mêmes vagues que la bannière du bot, aux couleurs de la saison, avec le décor des logos de saison. Cinq saisons : `halloween`, `noel`, `nouvel-an`, `saint-valentin`, `paques`. Le coin bas gauche reste dégagé, parce que Discord y pose l'avatar.
+
+| Fichier | Usage |
+|---|---|
+| `tlf-bot-banniere-<saison>-anime-680x240.gif` | Version animée, boucle de 4 s : bannière du profil du bot (Developer Portal) |
+| `tlf-bot-banniere-<saison>-680x240.png`, `-1360x480.png` et `.svg` | Version fixe : partout où un GIF ne passe pas, ou en image de post |
+
+- `bannieres/saisons/planche.png` montre les cinq bannières.
+- Pour retoucher, modifiez `scripts/build-bannieres-saisons.mjs`, puis lancez `npm run build:bannieres-saisons`. Les dessins et les mouvements sont partagés avec les logos de saison dans `scripts/lib/pixel-anim.mjs`.
+- Hors saison, revenez à `bannieres/tlf-bot-banniere-vagues-680x240.gif`.
 
 ## Logo sonore court
 
@@ -117,6 +131,7 @@ Prérequis : Node 20 ou plus, ffmpeg dans le PATH, `npm install`, puis `npx play
 |---|---|
 | `npm run build:branches` | Régénère `logo/branches/` (SVG vectorisés, PNG, planche) depuis `logo/branches/src/` |
 | `npm run build:saisons` | Régénère `logo/saisons/` (SVG fixes et animés, PNG, GIF, planche) |
+| `npm run build:bannieres-saisons` | Régénère `bannieres/saisons/` (bannières de saison du bot : SVG, PNG, GIF, planche) |
 | `npm run analyse:ident` | Mesure les attaques de C-final et écrit `ident/timing.json` (partie `full`) |
 | `npm run cut:ident` | Coupe, normalise et exporte le logo sonore court, écrit `ident/timing.json` (partie `short`) |
 | `npm run export:animations` | Exporte les 24 vidéos (et leurs versions muettes) dans `exports/` |
