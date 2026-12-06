@@ -13,6 +13,7 @@ Le monogramme **TLF** en blocs, 7 rectangles sur une grille 120 × 120, le derni
 | `logo/static/tlf-monogram-on-accent.svg` | Blanc sur fond orange, carré accent en noir |
 | `logo/static/tlf-avatar.svg` | Avatar carré 512 px, fond noir arrondi (GitHub, Discord) |
 | `logo/animated/*.svg` | 6 animations × clair/sombre, CSS intégré, voir `logo/animated/README.txt` |
+| `logo/animated/tlf-icone-volets-512.gif` | Icône animée 512 × 512 (ouverture en volets), pour l'icône du serveur Discord |
 | `logo/branches/*` | Lockups et avatars par branche, voir « Déclinaisons par branche » |
 
 Règles : ne pas déformer, recolorer ni ajouter d'effet. Zone de protection : la hauteur du carré accent, tout autour. Taille minimale : 24 px (64 px pour les avatars à pastille). Ne composez pas de lockup non officiel. Règles complètes : `presse/regles.md`.
@@ -53,6 +54,18 @@ Deux familles, dans `logo/branches/`. Le monogramme n'y est jamais déformé ni 
 - Sous 64 px, utilisez `logo/static/tlf-avatar.svg`, sans pastille : le libellé n'est plus lisible.
 - Le texte des SVG est vectorisé : aucune police n'est requise. Les sources avec `<text>` sont dans `logo/branches/src/`. Modifiez-les, puis lancez `npm run build:branches`.
 - `logo/branches/planche.svg` (et `.png`) montre toutes les variantes en clair et en sombre.
+
+## Intro vidéo
+
+`ident/tlf-studio-intro-sans-voix.mp4` : intro du studio de 8 s, sans voix off. À placer en tête des vidéos longues (trailers, dev-logs vidéo, présentations). Pour les formats courts, garder l'ident `TLF-ident-C-final`.
+
+## Fonds et bannières
+
+| Fichier | Taille | Usage |
+|---|---|---|
+| `fonds/tlf-fond-invitation-studio-1920x1080.png` | 1920 × 1080 | Monogramme en blocs 3D sur fond sombre : fond d'invitation du serveur Discord, fond d'écran, vignette de présentation |
+| `bannieres/tlf-bot-banniere-vagues-680x240.gif` | 680 × 240, animée | Bannière du profil de TLF Bot (vagues aux couleurs du studio) |
+| `bannieres/tlf-communaute-discord-1200x600.png` | 1200 × 600 | « Communauté · Join us » avec Tango, la mascotte : invitation au serveur Discord (annuaires de serveurs, posts) |
 
 ## Logo sonore court
 
