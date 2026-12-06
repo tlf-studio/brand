@@ -1,4 +1,4 @@
-# TLF Studio — identité visuelle
+# TLF Studio - identité visuelle
 
 Tout ce qu'il faut pour représenter TLF Studio : logos, couleurs, typographie, animations et ident vidéo.
 
