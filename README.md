@@ -18,6 +18,15 @@ Le monogramme **TLF** en blocs, 7 rectangles sur une grille 120 × 120, le derni
 
 Règles : ne pas déformer, recolorer ni ajouter d'effet. Zone de protection : la hauteur du carré accent, tout autour. Taille minimale : 24 px (64 px pour les avatars à pastille). Ne composez pas de lockup non officiel. Règles complètes : `presse/regles.md`.
 
+## Mascotte
+
+Tango, la mascotte du studio, est dans `mascotte/` :
+
+- `poses/` : 8 poses en 512 px (WebP, fond transparent).
+- `tetes/` : 4 têtes en 128 px (PNG).
+
+Tous droits réservés. Le détail et la provenance sont dans `mascotte/CREDITS.md`.
+
 ## Couleurs
 
 | Nom | Hex | Usage |
